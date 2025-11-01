@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Stone - Luxury Countertops</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: #0a0a0a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1rem;
+        }
+        .flyer {
+            width: 100%;
+            max-width: 420px;
+            background: #fff;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+            text-align: center;
+            position: relative;
+            border: 1px solid #e8e8e8;
+            animation: luxuryFade 0.9s ease-out;
+        }
+
+        @keyframes luxuryFade {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* LUXURY HEADER */
+        .logo {
+            background: linear-gradient(to right, #d4af37 0%, #f7e1a0 50%, #d4af37 100%);
+            color: #1a1a1a;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.9rem;
+            font-weight: 700;
+            padding: 1.8rem 1rem 1.3rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+        .logo::before {
+            content: "♦";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 6rem;
+            color: rgba(26,26,26,0.05);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .logo span {
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .tagline {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.15rem;
+            color: #b8860b;
+            margin: 1.4rem 0 1.2rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* COUNTERTOP-FOCUSED HERO */
+        .hero {
+            height: 240px;
+            background-image: url('https://images.ctfassets.net/79nimht05j33/1EueKEmvf53wmBRXJJb9i0/5e76cc96e10a8ed2bffbb0b42280e594/kitchen-marble-countertops.jpeg?w=1456&h=816&fl=progressive&q=70&fm=jpg&bg=transparent');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+            border-bottom: 6px solid #d4af37;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: "LUXURY COUNTERTOPS";
+            position: absolute;
+            bottom: 1.2rem;
+            left: 0;
+            right: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: white;
+            text-shadow: 0 3px 10px rgba(0,0,0,0.7);
+            letter-spacing: 4px;
+            font-weight: 700;
+        }
+
+        .offer {
+            background: #1a1a1a;
+            color: #d4af37;
+            padding: 1.6rem 1rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 2rem 1.5rem 1.5rem;
+            border-radius: 16px;
+            border: 2px solid #d4af37;
+            box-shadow: 0 10px 25px rgba(212,175,55,0.25);
+            letter-spacing: 1.5px;
+        }
+
+        .steps {
+            padding: 0 2rem 1.8rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #444;
+        }
+        .steps h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: #1a1a1a;
+            margin: 1.5rem 0 1rem;
+            font-size: 1.25rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            position: relative;
+        }
+        .steps h3::after {
+            content: "";
+            position: absolute;
+            bottom: -6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 2px;
+            background: #d4af37;
+        }
+        .steps ul {
+            text-align: left;
+            margin-left: 1.4rem;
+            list-style: none;
+        }
+        .steps li {
+            margin: 0.8rem 0;
+            position: relative;
+            font-weight: 500;
+            padding-left: 0.3rem;
+        }
+        .steps li::before {
+            content: "♦";
+            color: #d4af37;
+            position: absolute;
+            left: -1.4rem;
+            font-size: 0.9em;
+        }
+
+        .cta {
+            margin: 2rem 1.5rem;
+        }
+        .cta-button {
+            display: block;
+            background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+            color: #1a1a1a;
+            text-decoration: none;
+            padding: 1.2rem;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            border-radius: 50px;
+            box-shadow: 0 10px 25px rgba(212,175,55,0.4);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+        .cta-button:hover, .cta-button:active {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(212,175,55,0.5);
+        }
+
+        .contact {
+            background: #1a1a1a;
+            color: #eee;
+            padding: 1.6rem 1rem;
+            font-size: 1.05rem;
+            line-height: 1.9;
+        }
+        .contact strong {
+            color: #d4af37;
+            font-weight: 600;
+        }
+        .contact a {
+            color: #fff;
+            text-decoration: none;
+            border-bottom: 1px dotted #d4af37;
+            transition: all 0.2s;
+        }
+        .contact a:hover {
+            color: #d4af37;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        .footer {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            color: #ccc;
+            padding: 1.2rem;
+            background: #0a0a0a;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .flyer {
+                max-width: none;
+                width: 8.5in;
+                height: 11in;
+                border-radius: 0;
+                box-shadow: none;
+                border: none;
+            }
+            .logo { font-size: 4rem; padding: 2.5rem 1rem 1.8rem; }
+            .hero { height: 360px; }
+            .offer { font-size: 2.1rem; padding: 2rem; }
+            .cta-button { font-size: 1.8rem; padding: 1.5rem; }
+        }
+
+        @media (max-width: 480px) {
+            .logo { font-size: 2.4rem; padding: 1.5rem 0.8rem 1.2rem; }
+            .tagline { margin: 1.1rem 0 1rem; }
+            .hero { height: 190px; }
+            .offer { font-size: 1.5rem; margin: 1.6rem 1.2rem 1.3rem; }
+            .steps { padding: 0 1.5rem 1.5rem; }
+            .cta-button { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="flyer">
+        <!-- LUXURY HEADER -->
+        <div class="logo"><span>Good Stone</span></div>
+        <div class="tagline">Luxury Countertops • Timeless Elegance</div>
+
+        <!-- COUNTERTOP-FOCUSED HERO -->
+        <div class="hero"></div>
+
+        <!-- PREMIUM OFFER -->
+        <div class="offer">FREE In-Home Design Consultation</div>
+
+        <!-- ELEGANT STEPS -->
+        <div class="steps">
+            <h3>Your Journey to Perfection</h3>
+            <ul>
+                <li>Call or text to schedule your private consultation</li>
+                <li>We measure and design in your space</li>
+                <li>Receive your custom quote same day</li>
+            </ul>
+            <h3>Materials We Master</h3>
+            <ul>
+                <li>Granite • Quartz • Marble</li>
+                <li>Quartzite • Solid Surface • Custom Edges</li>
+            </ul>
+        </div>
+
+        <!-- GOLD CTA -->
+        <div class="cta">
+            <a href="tel:8017225908" class="cta-button">Call Good Stone Now</a>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="contact">
+            <p><strong>Phone:</strong> <a href="tel:8017225908">801-722-5908</a><br>
+               <strong>Email:</strong> <a href="mailto:GoodStoneCo@gmail.com">GoodStoneCo@gmail.com</a><br>
+               <strong>Web:</strong> <a href="https://goodstone.com" target="_blank">goodstone.com</a><br>
+               <strong>Serving:</strong> Salt Lake & Utah County</p>
+        </div>
+
+        <!-- ELEGANT FOOTER -->
+        <div class="footer">
+            GOOD STONE • 5-Year Warranty • Family Owned
+        </div>
+    </div>
+</body>
+</html>
